@@ -1,3 +1,19 @@
+Photo Publishr Online
+================
+_Upload now, publish when you want on Flickr_
+
+v1.1
+
+
+Description
+-----------
+
+Schedule when your Flickr photos will be published for public  
+
+Flicker OAuth supported.
+
+
+
 ## Features 
 
 ### Get photos
